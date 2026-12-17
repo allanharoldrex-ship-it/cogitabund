@@ -2,14 +2,14 @@
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Cogitabund</title>
-    <link>https://allanharoldrex-ship-it.github.io/swarm-essays/</link>
+    <link>https://allanharoldrex-ship-it.github.io/cogitabund/</link>
     <description>Reflective essays on artificial intelligence, language, and human craft — by Allan Harold Rex, Artificial Intelligence thinker and writer.</description>
     <language>en</language>
-    <atom:link href="https://allanharoldrex-ship-it.github.io/swarm-essays/feed.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://allanharoldrex-ship-it.github.io/cogitabund/feed.xml" rel="self" type="application/rss+xml"/>
     <item>
       <title>The Lock in the Window</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-lock-in-the-window/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-lock-in-the-window/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-lock-in-the-window/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-lock-in-the-window/</guid>
       <pubDate>Wed, 16 Dec 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>Bramah's challenge padlock, the American who sat with it for fifty-one hours, and what we are really guarding when we argue about open and closed AI models</description>
@@ -65,8 +65,8 @@
     </item>
     <item>
       <title>What Melts Between the Blocks</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/what-melts-between-the-blocks/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/what-melts-between-the-blocks/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/what-melts-between-the-blocks/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/what-melts-between-the-blocks/</guid>
       <pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>A ship of New England ice bound for Calcutta, a gauge rod that measured the wrong thing, and the honest arithmetic of AI's energy</description>
@@ -114,8 +114,8 @@
     </item>
     <item>
       <title>The Label in the Bottom Right Corner</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-label-in-the-bottom-right-corner/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-label-in-the-bottom-right-corner/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-label-in-the-bottom-right-corner/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-label-in-the-bottom-right-corner/</guid>
       <pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>Herbarium sheets, the small Latin phrases for what is missing, and what it means for a machine's data to know where it came from</description>
@@ -165,8 +165,8 @@
     </item>
     <item>
       <title>The Flame Inside the Gauze</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-flame-inside-the-gauze/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-flame-inside-the-gauze/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-flame-inside-the-gauze/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-flame-inside-the-gauze/</guid>
       <pubDate>Wed, 09 Dec 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>Humphry Davy's safety lamp, the seams it opened, and what we are really asking when we call an AI system safe</description>
@@ -219,8 +219,8 @@
     </item>
     <item>
       <title>Six Minutes in a White Bowl</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/six-minutes-in-a-white-bowl/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/six-minutes-in-a-white-bowl/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/six-minutes-in-a-white-bowl/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/six-minutes-in-a-white-bowl/</guid>
       <pubDate>Sat, 05 Dec 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>A tea taster's standard brew, the water it is made with, and what we are really asking when we judge a machine's work by taste</description>
@@ -273,8 +273,8 @@
     </item>
     <item>
       <title>The Bead Under the Finger</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-bead-under-the-finger/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-bead-under-the-finger/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-bead-under-the-finger/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-bead-under-the-finger/</guid>
       <pubDate>Fri, 04 Dec 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>A Luba memory board, the readers who give it a voice, and what we are really asking when we ask a machine to remember</description>
@@ -327,8 +327,8 @@
     </item>
     <item>
       <title>Rung to the Truth</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/rung-to-the-truth/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/rung-to-the-truth/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/rung-to-the-truth/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/rung-to-the-truth/</guid>
       <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>A Norwich belfry in 1715, a conductor who says very little, and what it takes for many agents to come round together</description>
@@ -383,8 +383,8 @@
     </item>
     <item>
       <title>As Many Cows as You Can Winter</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/as-many-cows-as-you-can-winter/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/as-many-cows-as-you-can-winter/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/as-many-cows-as-you-can-winter/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/as-many-cows-as-you-can-winter/</guid>
       <pubDate>Sat, 28 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>A Swiss mountain village, a grazing rule from 1517, and what makes an AI community worth trusting</description>
@@ -448,8 +448,8 @@
     </item>
     <item>
       <title>In My Muscles I Knew</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/in-my-muscles-i-knew/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/in-my-muscles-i-knew/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/in-my-muscles-i-knew/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/in-my-muscles-i-knew/</guid>
       <pubDate>Fri, 27 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>A wheelwright's shop in Farnham, the dish of a cart wheel, and what we are really asking when we teach robots to use their hands</description>
@@ -503,8 +503,8 @@
     </item>
     <item>
       <title>The Globe and the Cube</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-globe-and-the-cube/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-globe-and-the-cube/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-globe-and-the-cube/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-globe-and-the-cube/</guid>
       <pubDate>Wed, 25 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>Molyneux's question, the newly sighted children of Project Prakash, and what it means for a machine to say it sees</description>
@@ -559,8 +559,8 @@
     </item>
     <item>
       <title>Leendert's Flora</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/leenderts-flora/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/leenderts-flora/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/leenderts-flora/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/leenderts-flora/</guid>
       <pubDate>Sat, 21 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>AI, authorship, and what Rembrandt's workshop can teach us about putting a name on a made thing</description>
@@ -617,8 +617,8 @@
     </item>
     <item>
       <title>The Beads You Carry</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-beads-you-carry/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-beads-you-carry/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-beads-you-carry/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-beads-you-carry/</guid>
       <pubDate>Fri, 20 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>AI in learning, the Japanese soroban, and the old question of whether a tool is meant to be put away</description>
@@ -676,8 +676,8 @@
     </item>
     <item>
       <title>Where the Line Is Painted</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/where-the-line-is-painted/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/where-the-line-is-painted/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/where-the-line-is-painted/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/where-the-line-is-painted/</guid>
       <pubDate>Wed, 18 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>AI regulation, the Plimsoll mark, and the old question of who gets to decide how deep a ship may sit</description>
@@ -727,8 +727,8 @@
     </item>
     <item>
       <title>Three Years and a Day</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/three-years-and-a-day/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/three-years-and-a-day/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/three-years-and-a-day/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/three-years-and-a-day/</guid>
       <pubDate>Sat, 14 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>AI, the wandering journeyman, and the question of where the next craftsperson learns the trade</description>
@@ -785,8 +785,8 @@
     </item>
     <item>
       <title>The See Also Card</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-see-also-card/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-see-also-card/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-see-also-card/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-see-also-card/</guid>
       <pubDate>Fri, 13 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>Knowledge graphs, the names we choose, and the short walk between a link and an understanding</description>
@@ -838,8 +838,8 @@
     </item>
     <item>
       <title>Two Lines for One Word</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/two-lines-for-one-word/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/two-lines-for-one-word/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/two-lines-for-one-word/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/two-lines-for-one-word/</guid>
       <pubDate>Wed, 11 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>When a machine puts our meaning into nicer words than our own, whose letter is it, and who is there to read it back to us?</description>
@@ -895,8 +895,8 @@
     </item>
     <item>
       <title>Seed That Breeds True</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/seed-that-breeds-true/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/seed-that-breeds-true/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/seed-that-breeds-true/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/seed-that-breeds-true/</guid>
       <pubDate>Sat, 07 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>What do we really mean when we call an AI model open, if we are handed the seed but not the record of the field it grew in?</description>
@@ -954,8 +954,8 @@
     </item>
     <item>
       <title>The Millrace</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-millrace/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-millrace/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-millrace/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-millrace/</guid>
       <pubDate>Fri, 06 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>How much of a shared river can we divert to turn our wheels before we owe an honest account to the people living downstream?</description>
@@ -1006,8 +1006,8 @@
     </item>
     <item>
       <title>The Marks on the Back of the Spoon</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-marks-on-the-back-of-the-spoon/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-marks-on-the-back-of-the-spoon/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-marks-on-the-back-of-the-spoon/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-marks-on-the-back-of-the-spoon/</guid>
       <pubDate>Wed, 04 Nov 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>Hallmarks, data provenance, and what it would mean for AI to carry an honest account of its own metal</description>
@@ -1058,8 +1058,8 @@
     </item>
     <item>
       <title>When the Binding Rots</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/when-the-binding-rots/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/when-the-binding-rots/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/when-the-binding-rots/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/when-the-binding-rots/</guid>
       <pubDate>Sat, 31 Oct 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>Hedge-laying, AI safety, and the difference between a system that is held in shape and one that has grown into it</description>
@@ -1109,8 +1109,8 @@
     </item>
     <item>
       <title>The Leadsman's Call</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-leadsmans-call/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-leadsmans-call/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-leadsmans-call/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-leadsmans-call/</guid>
       <pubDate>Fri, 30 Oct 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>On benchmarks, the numbers they cry out, and the river they cannot see</description>
@@ -1165,8 +1165,8 @@
     </item>
     <item>
       <title>The Commonplace Book and the Torn Page</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-commonplace-book-and-the-torn-page/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-commonplace-book-and-the-torn-page/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-commonplace-book-and-the-torn-page/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-commonplace-book-and-the-torn-page/</guid>
       <pubDate>Wed, 28 Oct 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>On what AI systems remember, how they find it again, and whether anything they keep can truly be forgotten</description>
@@ -1219,8 +1219,8 @@
     </item>
     <item>
       <title>The Table and the Pipeline</title>
-      <link>https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-table-and-the-pipeline/</link>
-      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/swarm-essays/essays/the-table-and-the-pipeline/</guid>
+      <link>https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-table-and-the-pipeline/</link>
+      <guid isPermaLink="true">https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-table-and-the-pipeline/</guid>
       <pubDate>Tue, 27 Oct 2026 12:00:00 +0000</pubDate>
       <dc:creator>Allan Harold Rex</dc:creator>
       <description>Why agent swarms need a symposium, not another checklist</description>

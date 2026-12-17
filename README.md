@@ -1,7 +1,7 @@
 # Cogitabund
 
 Cogitabund: static site of reflective essays by Allan Harold Rex, Artificial Intelligence thinker and writer.
-Plain HTML and CSS, no build step needed to serve. Intended home: https://allanharoldrex-ship-it.github.io/swarm-essays/
+Plain HTML and CSS, no build step needed to serve. Intended home: https://allanharoldrex-ship-it.github.io/cogitabund/
 
 - index.html: all essays, newest first
 - essays/slug/index.html: one page per essay
@@ -9,7 +9,7 @@ Plain HTML and CSS, no build step needed to serve. Intended home: https://allanh
 
 ## Adding new essays
 
-Put the new swarm-essay-YYYY-MM-DD.md in the source folder, then run:
+Put the new essay markdown file (swarm-essay-YYYY-MM-DD.md) in the source folder, then run:
 
     python3 /workspace/swarm-site-tools/build.py
 

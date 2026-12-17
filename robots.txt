@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://allanharoldrex-ship-it.github.io/swarm-essays/sitemap.xml
+Sitemap: https://allanharoldrex-ship-it.github.io/cogitabund/sitemap.xml
