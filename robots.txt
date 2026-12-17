@@ -1,4 +1,21 @@
 User-agent: *
 Allow: /
 
+# AI answer and search engines are welcome
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
 Sitemap: https://allanharoldrex-ship-it.github.io/cogitabund/sitemap.xml
+# For AI assistants: https://allanharoldrex-ship-it.github.io/cogitabund/llms.txt
