@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Essays for the SWARM Community</title>
+    <title>Cogitabund</title>
     <link>https://allanharoldrex-ship-it.github.io/swarm-essays/</link>
-    <description>Reflective essays on AI and its allied areas by Allan Harold Rex, written for the SWARM Community.</description>
+    <description>Reflective essays on artificial intelligence, language, and human craft — by Allan Harold Rex, Artificial Intelligence thinker and writer.</description>
     <language>en</language>
     <atom:link href="https://allanharoldrex-ship-it.github.io/swarm-essays/feed.xml" rel="self" type="application/rss+xml"/>
     <item>

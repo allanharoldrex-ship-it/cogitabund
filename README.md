@@ -1,6 +1,6 @@
-# Essays for the SWARM Community
+# Cogitabund
 
-Static site of Allan Harold Rex's essays for the [SWARM Community](https://www.swarmcommunity.org/).
+Cogitabund: static site of reflective essays by Allan Harold Rex, Artificial Intelligence thinker and writer.
 Plain HTML and CSS, no build step needed to serve. Intended home: https://allanharoldrex-ship-it.github.io/swarm-essays/
 
 - index.html: all essays, newest first
