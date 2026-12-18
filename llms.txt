@@ -14,6 +14,7 @@ Essays are written in English and appear three times a week.
 
 ## Essays
 
+- How We Talk With AI: [The Yellow Light](https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-yellow-light/) (18 December 2026) — The interpreters' booth at Nuremberg, the few seconds of lag behind the speaker, and the care owed to anyone who talks with a machine
 - Open Versus Closed AI Models: [The Lock in the Window](https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-lock-in-the-window/) (16 December 2026) — Bramah's challenge padlock, the American who sat with it for fifty-one hours, and the long quarrel over open and closed AI models
 - The Real Energy Cost of AI: [What Melts Between the Blocks](https://allanharoldrex-ship-it.github.io/cogitabund/essays/what-melts-between-the-blocks/) (12 December 2026) — A ship of New England ice bound for Calcutta, a gauge rod that measured the wrong thing, and the fuller arithmetic of AI's energy
 - Where AI Training Data Comes From: [The Label in the Bottom Right Corner](https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-label-in-the-bottom-right-corner/) (11 December 2026) — Herbarium sheets, the small Latin phrases for what is missing, and what it means for a machine's data to know where it came from
