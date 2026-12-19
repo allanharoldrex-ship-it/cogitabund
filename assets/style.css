@@ -10,6 +10,12 @@ body { margin:0; background:var(--bg); color:var(--ink);
 .site-title { font-size:1.05rem; letter-spacing:.02em; color:var(--ink); text-decoration:none; }
 .site-header nav a { font-size:.95rem; color:var(--muted); text-decoration:none; margin-left:1rem; }
 .site-header nav a:hover { color:var(--accent); }
+.site-header .wrap { align-items:center; }
+.site-title { display:inline-flex; align-items:center; gap:.6rem; }
+.site-logo { display:block; width:34px; height:34px; border-radius:7px; object-fit:cover;
+  box-shadow:0 0 0 1px rgba(43,39,35,.08); }
+.intro-logo { display:block; width:96px; height:96px; border-radius:14px; object-fit:cover;
+  margin:0 0 1.2rem; box-shadow:0 1px 3px rgba(43,39,35,.14), 0 0 0 1px rgba(43,39,35,.06); }
 a { color:var(--accent); text-decoration-thickness:1px; text-underline-offset:2px; }
 h1 { font-weight:normal; font-size:2.3rem; line-height:1.2; margin:.2rem 0 .6rem; }
 .topic { font-size:.8rem; letter-spacing:.13em; text-transform:uppercase; color:var(--accent);

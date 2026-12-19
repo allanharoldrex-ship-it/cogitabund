@@ -1,3 +1,5 @@
+<img src="assets/img/cogitabund-logo.png" alt="Cogitabund" width="120" />
+
 # Cogitabund
 
 Reflective essays on artificial intelligence, language, and the quiet work of thinking, by **Allan Harold Rex**, Artificial Intelligence thinker and writer.
