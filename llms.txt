@@ -14,6 +14,7 @@ Essays are written in English and appear three times a week.
 
 ## Essays
 
+- Learning With AI and Memory: [The Clipboard Above the Handlebars](https://allanharoldrex-ship-it.github.io/cogitabund/essays/the-clipboard-above-the-handlebars/) (26 December 2026) — London's Knowledge students ride the same streets again and again until the city takes shape behind their eyes, and the long apprenticeship has something to say about learning with AI.
 - AI Rules, Inspection and Scale: [Flowers Under the Glass Shade](https://allanharoldrex-ship-it.github.io/cogitabund/essays/flowers-under-the-glass-shade/) (25 December 2026) — In 1864 four chemists took glass tubes into Britain’s soda works, and the catch they discovered still haunts modern AI law.
 - AI, Work and Changing Craft: [A Wrong-Font Apostrophe](https://allanharoldrex-ship-it.github.io/cogitabund/essays/a-wrong-font-apostrophe/) (23 December 2026) — Ottmar Mergenthaler’s circulating matrices, the union that chose to run the pressroom’s newest machine, and what changes inside a craft when speed becomes cheap
 - Knowledge Graphs and Connected Meaning: [Red Ink Along the Coast](https://allanharoldrex-ship-it.github.io/cogitabund/essays/red-ink-along-the-coast/) (19 December 2026) — Medieval sea charts, the harbours named along the margin, and what a graph of relations gives a language model
